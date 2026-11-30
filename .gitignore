@@ -6,3 +6,6 @@ Thumbs.db
 # Editor
 .vscode/*
 !.vscode/settings.json
+
+# Local Node.js runtime
+nodejs/
