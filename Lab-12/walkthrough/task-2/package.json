@@ -1,0 +1,13 @@
+{
+  "name": "lab12-walkthrough-task-2",
+  "version": "1.0.0",
+  "description": "Lab 12 Walkthrough Task 2: Completing CRUD (POST, PUT, DELETE)",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}

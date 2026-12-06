@@ -1,0 +1,13 @@
+{
+  "name": "lab12-walkthrough-task-1",
+  "version": "1.0.0",
+  "description": "Lab 12 Walkthrough Task 1: GET Routes and Route Parameters",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "lab-11-walkthrough",
+  "version": "1.0.0",
+  "description": "Walkthrough tasks for Lab 11: Node.js Basics and HTTP Server",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "Student",
+  "license": "MIT"
+}

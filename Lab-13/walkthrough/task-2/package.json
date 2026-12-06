@@ -1,0 +1,15 @@
+{
+  "name": "lab13-walkthrough-task-2",
+  "version": "1.0.0",
+  "description": "Lab 13 Walkthrough Task 2: Complete Books CRUD API with PUT and DELETE routes",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "sequelize": "^6.37.5",
+    "sqlite3": "^5.1.7"
+  }
+}

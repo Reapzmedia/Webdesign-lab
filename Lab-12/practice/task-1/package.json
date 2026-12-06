@@ -1,0 +1,13 @@
+{
+  "name": "lab12-practice-task-1",
+  "version": "1.0.0",
+  "description": "Lab 12 Practice Task 1: Products CRUD API",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}

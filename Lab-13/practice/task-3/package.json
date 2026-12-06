@@ -1,0 +1,15 @@
+{
+  "name": "lab13-practice-task-3",
+  "version": "1.0.0",
+  "description": "Lab 13 Practice Task 3: Related Category and Product models with /api/categories/:id/products",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "sequelize": "^6.37.5",
+    "sqlite3": "^5.1.7"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "lab-11-practice",
+  "version": "1.0.0",
+  "description": "Practice tasks for Lab 11: Node.js HTTP Servers",
+  "type": "module",
+  "scripts": {
+    "task1": "node practice-1.js",
+    "task2": "node practice-2.js",
+    "task3": "node practice-3.js"
+  },
+  "keywords": [],
+  "author": "Student",
+  "license": "MIT"
+}

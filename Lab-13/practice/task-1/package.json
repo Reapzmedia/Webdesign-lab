@@ -1,0 +1,15 @@
+{
+  "name": "lab13-practice-task-1",
+  "version": "1.0.0",
+  "description": "Lab 13 Practice Task 1: Products model and full CRUD API with Sequelize",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "sequelize": "^6.37.5",
+    "sqlite3": "^5.1.7"
+  }
+}
